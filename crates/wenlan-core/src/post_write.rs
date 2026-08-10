@@ -43,6 +43,55 @@ pub struct MemoryUpdate<'a> {
     pub memory_type: Option<&'a str>,
 }
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum PipelineStage<'a> {
+    Distill,
+    ReDistill,
+    PageGrowth,
+    RefineryMerge,
+    Unknown(&'a str),
+}
+
+impl PipelineStage<'_> {
+    pub fn as_str(&self) -> &str {
+        match self {
+            Self::Distill => "distill",
+            Self::ReDistill => "re_distill",
+            Self::PageGrowth => "page_growth",
+            Self::RefineryMerge => "refinery_merge",
+            Self::Unknown(value) => value,
+        }
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Writer<'a> {
+    Human(&'a str),
+    Agent(&'a str),
+    Pipeline(PipelineStage<'a>),
+}
+
+impl<'a> Writer<'a> {
+    pub fn classify(value: &'a str) -> Self {
+        match value {
+            "manual_edit" | "fs_edit" => Self::Human(value),
+            "agent_refresh" => Self::Agent(value),
+            "distill" => Self::Pipeline(PipelineStage::Distill),
+            "re_distill" => Self::Pipeline(PipelineStage::ReDistill),
+            "page_growth" => Self::Pipeline(PipelineStage::PageGrowth),
+            "refinery_merge" => Self::Pipeline(PipelineStage::RefineryMerge),
+            value => Self::Pipeline(PipelineStage::Unknown(value)),
+        }
+    }
+
+    pub fn as_str(&self) -> &str {
+        match self {
+            Self::Human(value) | Self::Agent(value) => value,
+            Self::Pipeline(stage) => stage.as_str(),
+        }
+    }
+}
+
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RepairWriteProof {
     before_target_receipt: RepairDigest,
@@ -2621,8 +2670,12 @@ async fn create_page_impl(
 /// this guard, so routing it through PageWrite preserves that behavior.
 fn skip_hallucination_guard(edited_by: &str) -> bool {
     matches!(
-        edited_by,
-        "distill" | "re_distill" | "page_growth" | "refinery_merge" | "agent_refresh"
+        Writer::classify(edited_by),
+        Writer::Pipeline(PipelineStage::Distill)
+            | Writer::Pipeline(PipelineStage::ReDistill)
+            | Writer::Pipeline(PipelineStage::PageGrowth)
+            | Writer::Pipeline(PipelineStage::RefineryMerge)
+            | Writer::Agent("agent_refresh")
     )
 }
 
@@ -2631,8 +2684,11 @@ fn skip_hallucination_guard(edited_by: &str) -> bool {
 /// Do NOT merge: skip_hallucination_guard skips; is_llm_rewrite enables.
 fn is_llm_rewrite(edited_by: &str) -> bool {
     matches!(
-        edited_by,
-        "distill" | "re_distill" | "page_growth" | "refinery_merge"
+        Writer::classify(edited_by),
+        Writer::Pipeline(PipelineStage::Distill)
+            | Writer::Pipeline(PipelineStage::ReDistill)
+            | Writer::Pipeline(PipelineStage::PageGrowth)
+            | Writer::Pipeline(PipelineStage::RefineryMerge)
     )
 }
 
@@ -2641,7 +2697,7 @@ pub fn page_is_human_owned(page: &crate::pages::Page) -> bool {
 }
 
 fn is_machine_page_write(edited_by: &str) -> bool {
-    !matches!(edited_by, "manual_edit" | "fs_edit")
+    !matches!(Writer::classify(edited_by), Writer::Human(_))
 }
 
 /// Stage a machine write to a human-owned page as a pending revision card
