@@ -1,0 +1,4 @@
+node_modules/
+# Generated at release time from root files by release.yml. Don't commit.
+README.md
+LICENSE

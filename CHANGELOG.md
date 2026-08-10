@@ -1,0 +1,510 @@
+# Changelog
+
+## [0.13.2](https://github.com/limike954/trajectory-data-00016/compare/v0.13.1...v0.13.2) (2026-07-14)
+
+
+### Bug Fixes
+
+* gate releases behind a prerelease, not a draft ([#340](https://github.com/limike954/trajectory-data-00016/issues/340)) ([ecdfd0a](https://github.com/limike954/trajectory-data-00016/commit/ecdfd0aec6dadd55c9a0c32f91d9fdf2c7a479cb))
+* harden evidence-driven lint maintenance paths ([#351](https://github.com/limike954/trajectory-data-00016/issues/351)) ([92020e6](https://github.com/limike954/trajectory-data-00016/commit/92020e6e9417b5d0206ae32abf4f563672f2c63c))
+
+## [0.13.1](https://github.com/limike954/trajectory-data-00016/compare/v0.13.0...v0.13.1) (2026-07-13)
+
+
+### Bug Fixes
+
+* add whole-system and deep semantic lint diagnostics ([#343](https://github.com/limike954/trajectory-data-00016/issues/343)) ([1c912fb](https://github.com/limike954/trajectory-data-00016/commit/1c912fb10986b600227be72da2b36abc5cc2e36a))
+* harden lint diagnostics from live dogfood ([#349](https://github.com/limike954/trajectory-data-00016/issues/349)) ([f567f22](https://github.com/limike954/trajectory-data-00016/commit/f567f2243251d428e1de06fc1cf198814ff57f1c))
+* keep daemon responsive during directory sync ([#350](https://github.com/limike954/trajectory-data-00016/issues/350)) ([54f3dd3](https://github.com/limike954/trajectory-data-00016/commit/54f3dd3903de0566be30becc1c241ed1b88fc887))
+
+## [0.13.0](https://github.com/limike954/trajectory-data-00016/compare/v0.12.1...v0.13.0) (2026-07-12)
+
+
+### Features
+
+* external-LLM API key (Bearer), config hot-swap, external status ([#342](https://github.com/limike954/trajectory-data-00016/issues/342)) ([960095c](https://github.com/limike954/trajectory-data-00016/commit/960095c457a7992c69fc77a7d1b2f3d6b77d9f5e))
+
+## [0.12.1](https://github.com/limike954/trajectory-data-00016/compare/v0.12.0...v0.12.1) (2026-07-12)
+
+
+### Bug Fixes
+
+* enforce release and public contract drift checks ([#341](https://github.com/limike954/trajectory-data-00016/issues/341)) ([9a59085](https://github.com/limike954/trajectory-data-00016/commit/9a590858f34336ece715a4b6ab537865b31df6cc))
+* route document source pages through PageWrite ([a0861b2](https://github.com/limike954/trajectory-data-00016/commit/a0861b241767a58e46008bf2236c7dde54ca56d8))
+
+## [0.12.0](https://github.com/limike954/trajectory-data-00016/compare/v0.11.0...v0.12.0) (2026-07-08)
+
+
+### Features
+
+* distill redesign - one refresh op, canonical PageWrite births, citation-gated synthesis ([#336](https://github.com/limike954/trajectory-data-00016/issues/336)) ([33a721c](https://github.com/limike954/trajectory-data-00016/commit/33a721c4544fdac7956087f8bfe647e484507c1f))
+* per-claim verified citations for wiki pages ([#332](https://github.com/limike954/trajectory-data-00016/issues/332)) ([2f6ee4b](https://github.com/limike954/trajectory-data-00016/commit/2f6ee4bdc3db4c833f00de6991fc71907cd5fc92))
+
+
+### Bug Fixes
+
+* guard loopback daemon against cross-origin browser access; gate release publish on build success ([#335](https://github.com/limike954/trajectory-data-00016/issues/335)) ([4ee3ee5](https://github.com/limike954/trajectory-data-00016/commit/4ee3ee5299de123d6734c6fa2780cda8e42591e9))
+* **server:** bind port before any data-dir work ([#334](https://github.com/limike954/trajectory-data-00016/issues/334)) ([046a1c9](https://github.com/limike954/trajectory-data-00016/commit/046a1c919dd84b040dc16163d39f55226a618dc6))
+
+## [0.11.0](https://github.com/limike954/trajectory-data-00016/compare/v0.10.1...v0.11.0) (2026-07-03)
+
+
+### Features
+
+* doc-grounded revisions — documents propose rewrites to conflicting captures (L3) ([#330](https://github.com/limike954/trajectory-data-00016/issues/330)) ([7267699](https://github.com/limike954/trajectory-data-00016/commit/7267699ce5423a76875f149492fe839f843b1960))
+
+## [0.10.1](https://github.com/limike954/trajectory-data-00016/compare/v0.10.0...v0.10.1) (2026-07-03)
+
+
+### Bug Fixes
+
+* clean up Wenlan command surface ([bcd56e8](https://github.com/limike954/trajectory-data-00016/commit/bcd56e8d51c02fd27f7fd90bc20a0a19634453e0))
+
+## [0.10.0](https://github.com/limike954/trajectory-data-00016/compare/v0.9.6...v0.10.0) (2026-07-02)
+
+
+### Features
+
+* folder & multi-format document ingest (L1) ([#320](https://github.com/limike954/trajectory-data-00016/issues/320)) ([4cdc456](https://github.com/limike954/trajectory-data-00016/commit/4cdc45613fac42c51336b295c39295fdc859a569))
+
+
+### Bug Fixes
+
+* port pages skill to Codex plugin ([#318](https://github.com/limike954/trajectory-data-00016/issues/318)) ([1d869cd](https://github.com/limike954/trajectory-data-00016/commit/1d869cda53c14a4b14c38cafd6f0ffa1900cc897))
+
+## [0.9.6](https://github.com/limike954/trajectory-data-00016/compare/v0.9.5...v0.9.6) (2026-07-01)
+
+
+### Bug Fixes
+
+* add Codex plugin install path ([eac308e](https://github.com/limike954/trajectory-data-00016/commit/eac308e62d3bd2c81207b846c2790c421eb0e571))
+* add Wenlan plugin shared contract ([4e786e9](https://github.com/limike954/trajectory-data-00016/commit/4e786e91e1d122ba0b1db6ee8efda9519f72de68))
+* stop space auto-create and cascade space moves ([993a039](https://github.com/limike954/trajectory-data-00016/commit/993a039267e4a6cd938fe3e0eaaf92a67dfd5cc5))
+
+## [0.9.5](https://github.com/limike954/trajectory-data-00016/compare/v0.9.4...v0.9.5) (2026-06-30)
+
+
+### Bug Fixes
+
+* /curate revision queue overhaul — diff preview, dismiss=unstage, dead-code cleanup ([#311](https://github.com/limike954/trajectory-data-00016/issues/311)) ([d072a38](https://github.com/limike954/trajectory-data-00016/commit/d072a380c8fe819bc896176e4d5a6705d424cf49))
+
+## [0.9.4](https://github.com/limike954/trajectory-data-00016/compare/v0.9.3...v0.9.4) (2026-06-30)
+
+
+### Bug Fixes
+
+* pages/curate CLI-first browse + Wenlan capture-guidance boundary ([#310](https://github.com/limike954/trajectory-data-00016/issues/310)) ([682ba36](https://github.com/limike954/trajectory-data-00016/commit/682ba360e304646dbec206b6616cb18a9f7eae32))
+* preserve edited pages on skipped re-distill ([ab84bdd](https://github.com/limike954/trajectory-data-00016/commit/ab84bdd63080a4473b2d7d583a2ee1be35202ecc))
+
+## [0.9.3](https://github.com/limike954/trajectory-data-00016/compare/v0.9.2...v0.9.3) (2026-06-29)
+
+
+### Bug Fixes
+
+* add `wenlan pages` CLI; /pages skill browses + opens via it ([#307](https://github.com/limike954/trajectory-data-00016/issues/307)) ([f29b5ff](https://github.com/limike954/trajectory-data-00016/commit/f29b5ff15c4795de6994a9561f452242d6657595))
+* include document tag map in tags response ([#304](https://github.com/limike954/trajectory-data-00016/issues/304)) ([1fdd5f3](https://github.com/limike954/trajectory-data-00016/commit/1fdd5f300015b015ff63e6f39a617184cef5361e))
+* share on-device model DTOs ([e401bc3](https://github.com/limike954/trajectory-data-00016/commit/e401bc3798bac804abf7d4069d8f7fc62ce78a6f))
+
+## [0.9.2](https://github.com/limike954/trajectory-data-00016/compare/v0.9.1...v0.9.2) (2026-06-26)
+
+
+### Bug Fixes
+
+* repair stale wenlan plugin runtime ([963ab28](https://github.com/limike954/trajectory-data-00016/commit/963ab2824306ce9200fc7756aa0e2cdc50dfbe1f))
+* surface distilled wiki pages across recall/search surfaces, space + tier gated ([#303](https://github.com/limike954/trajectory-data-00016/issues/303)) ([d6f770c](https://github.com/limike954/trajectory-data-00016/commit/d6f770c978e1885a1d8c881705ea4bb9c14e36bc))
+
+## [0.9.1](https://github.com/limike954/trajectory-data-00016/compare/v0.9.0...v0.9.1) (2026-06-24)
+
+
+### Bug Fixes
+
+* complete Origin→Wenlan rebrand tail (docs, plugin, scripts) ([#292](https://github.com/limike954/trajectory-data-00016/issues/292)) ([3f80de3](https://github.com/limike954/trajectory-data-00016/commit/3f80de307f55a60dc8da248741cfa87eb0e53e7f))
+* **dist:** complete origin→wenlan cleanup across all publish surfaces ([#289](https://github.com/limike954/trajectory-data-00016/issues/289)) ([8b1c6de](https://github.com/limike954/trajectory-data-00016/commit/8b1c6dedc83d667e0197652c6f64ac1bf182f187))
+* rename CLI MCP server handle origin -&gt; wenlan; drop tracked ffmpeg2pass junk ([#294](https://github.com/limike954/trajectory-data-00016/issues/294)) ([cce076a](https://github.com/limike954/trajectory-data-00016/commit/cce076a80e7071d4e0339be7ecde0469ea0649f5))
+
+## [0.9.0](https://github.com/limike954/trajectory-data-00016/compare/v0.8.6...v0.9.0) (2026-06-23)
+
+
+### Features
+
+* Phase-5 publish cutover — flip distribution identities to wenlan ([#288](https://github.com/limike954/trajectory-data-00016/issues/288)) ([3474f0c](https://github.com/limike954/trajectory-data-00016/commit/3474f0ccb9a648d2c18a86f3c7daefa2d7a64b04))
+* rebrand to Wenlan (文瀾) ([#284](https://github.com/limike954/trajectory-data-00016/issues/284)) ([19441c8](https://github.com/limike954/trajectory-data-00016/commit/19441c8eadf047bb1dcd5c9d7821a59ca984b319))
+
+
+### Bug Fixes
+
+* config-backed WENLAN_RERANKER_MODE via `wenlan reranker <off|lite|full>` ([#285](https://github.com/limike954/trajectory-data-00016/issues/285)) ([33f89af](https://github.com/limike954/trajectory-data-00016/commit/33f89afd080540c0570b3d50b5699958d82ef8a5))
+
+## [0.8.6](https://github.com/limike954/trajectory-data-00016/compare/v0.8.5...v0.8.6) (2026-06-22)
+
+
+### Bug Fixes
+
+* ORIGIN_RERANKER_MODE (off|lite|full) — reachable cross-encoder rerank ([#282](https://github.com/limike954/trajectory-data-00016/issues/282)) ([be88029](https://github.com/limike954/trajectory-data-00016/commit/be880296a4a33615c60aa5b0d9d16e57ddfeb76e))
+
+
+### Performance Improvements
+
+* continuous-batch slot backfill for on-device enrichment (default-OFF, 1.65x decode) ([#276](https://github.com/limike954/trajectory-data-00016/issues/276)) ([68f2f76](https://github.com/limike954/trajectory-data-00016/commit/68f2f765fe3fd90eaed0bc41032d04a75779839e))
+* **engine:** prefill-side prefix-KV cache for on-device enrichment (default-OFF, ~1.9x prefill) ([#278](https://github.com/limike954/trajectory-data-00016/issues/278)) ([8274538](https://github.com/limike954/trajectory-data-00016/commit/827453837204b692bbf776c9dbedeeedb6cbc9e8))
+
+## [0.8.5](https://github.com/limike954/trajectory-data-00016/compare/v0.8.4...v0.8.5) (2026-06-19)
+
+
+### Bug Fixes
+
+* **eval:** scenario concurrency for on-device LME CE A/B + batch-log instrumentation ([#270](https://github.com/limike954/trajectory-data-00016/issues/270)) ([b06872d](https://github.com/limike954/trajectory-data-00016/commit/b06872d49c7b3481db6b6c37a0a49aa3688cba88))
+* guard migration 55 Pass B against orphaned entity_id ([#274](https://github.com/limike954/trajectory-data-00016/issues/274)) ([3273a51](https://github.com/limike954/trajectory-data-00016/commit/3273a51943acbb3a9d5e95fbf516baa6bd014e09))
+* **llm:** no-truncation invariant for continuous-batch coalescer ([#272](https://github.com/limike954/trajectory-data-00016/issues/272)) ([22eae08](https://github.com/limike954/trajectory-data-00016/commit/22eae0843c5fcd534eef47d3a042036716db0ad8))
+
+## [0.8.4](https://github.com/limike954/trajectory-data-00016/compare/v0.8.3...v0.8.4) (2026-06-14)
+
+
+### Bug Fixes
+
+* **eval:** CE answer-accuracy 2-arm gate (event_date + power) ([#263](https://github.com/limike954/trajectory-data-00016/issues/263)) ([a051807](https://github.com/limike954/trajectory-data-00016/commit/a05180793189b23050b43131d7fa65b586713fd1))
+* reliable + observable daemon upgrades (restart, version handshake, reranker status, backfill/sweep notices) ([#265](https://github.com/limike954/trajectory-data-00016/issues/265)) ([14d2b07](https://github.com/limike954/trajectory-data-00016/commit/14d2b07916b3ae68cb4e4b44fd06e722b88cd12a))
+
+## [0.8.3](https://github.com/limike954/trajectory-data-00016/compare/v0.8.2...v0.8.3) (2026-06-11)
+
+
+### Bug Fixes
+
+* **retrieval:** default cross-encoder model bge-reranker-base ([#261](https://github.com/limike954/trajectory-data-00016/issues/261)) ([16edb67](https://github.com/limike954/trajectory-data-00016/commit/16edb675465a0b2532d7990cb09725372fb7f937))
+
+## [0.8.2](https://github.com/limike954/trajectory-data-00016/compare/v0.8.1...v0.8.2) (2026-06-11)
+
+
+### Bug Fixes
+
+* **eval:** channel_touched G3 attribution probes (de-star graph_stream + rerank arms) ([#258](https://github.com/limike954/trajectory-data-00016/issues/258)) ([7eff243](https://github.com/limike954/trajectory-data-00016/commit/7eff243a68cd7d28d5c9048af471952a89811eaa))
+* **eval:** G3 A/A-floored verdict gate + page-substrate presence floor (Eval-Trust v3) ([#255](https://github.com/limike954/trajectory-data-00016/issues/255)) ([823fb15](https://github.com/limike954/trajectory-data-00016/commit/823fb15ff94c220bf133c23cc18dc70e6aab1703))
+* **eval:** seed orchestrator fails loud on unavailable LLM / zero distilled pages ([#259](https://github.com/limike954/trajectory-data-00016/issues/259)) ([3fe652d](https://github.com/limike954/trajectory-data-00016/commit/3fe652de829f64850baca6f9867232ab68136c97))
+* **provenance:** P3 workspace axis + consolidation lifecycle (demotion eval-gated PASS) ([#256](https://github.com/limike954/trajectory-data-00016/issues/256)) ([66a8ab4](https://github.com/limike954/trajectory-data-00016/commit/66a8ab4350814fdd3c9941865742408115a408af))
+* **retrieval:** CE skip-preference bypass + rerank/graph-stack paired A/B arms ([#251](https://github.com/limike954/trajectory-data-00016/issues/251)) ([31ca621](https://github.com/limike954/trajectory-data-00016/commit/31ca62121590a8a74e1b8316e91f01a66a47f962))
+* **retrieval:** graph memory stream default-on (quick path only) ([#257](https://github.com/limike954/trajectory-data-00016/issues/257)) ([df42f7e](https://github.com/limike954/trajectory-data-00016/commit/df42f7e18dd64bf18d464d132b30d34e45e75ea6))
+
+## [0.8.1](https://github.com/limike954/trajectory-data-00016/compare/v0.8.0...v0.8.1) (2026-06-09)
+
+
+### Bug Fixes
+
+* **eval:** LME retrieval ingest-parity HOW + graph/intent apparatus ([#10](https://github.com/limike954/trajectory-data-00016/issues/10)/[#15](https://github.com/limike954/trajectory-data-00016/issues/15)) ([#247](https://github.com/limike954/trajectory-data-00016/issues/247)) ([92cb68d](https://github.com/limike954/trajectory-data-00016/commit/92cb68d71e0d9fcf920985caf041ba38a013421d))
+* **provenance:** P2 typed page_evidence successor table, source-less pages, review_status trust gate ([#249](https://github.com/limike954/trajectory-data-00016/issues/249)) ([b245686](https://github.com/limike954/trajectory-data-00016/commit/b245686ca844303c7fd3c09495cb14e582e7de1e))
+
+## [0.8.0](https://github.com/limike954/trajectory-data-00016/compare/v0.7.0...v0.8.0) (2026-06-08)
+
+
+### Features
+
+* **eval+server:** foundations P0b — comparable hash + path layout + daemon port discovery ([#190](https://github.com/limike954/trajectory-data-00016/issues/190)) ([032ce63](https://github.com/limike954/trajectory-data-00016/commit/032ce6316c8bdbcd944a22be3cb0145aa4374534))
+* **eval:** foundations P0a — additive types + LatencySummary wiring ([#178](https://github.com/limike954/trajectory-data-00016/issues/178)) ([46a9703](https://github.com/limike954/trajectory-data-00016/commit/46a9703ad65a528f866682d145ccfa77b7b19f6e))
+* **eval:** foundations P0c — cost caps + wall-clock watchdog + save guards + cleanup ([#191](https://github.com/limike954/trajectory-data-00016/issues/191)) ([ffbda8f](https://github.com/limike954/trajectory-data-00016/commit/ffbda8febe196b2d110e8923d9fdd2153d607315))
+* **eval:** foundations P1 — L1 baseline plumbing + citation discipline ([#192](https://github.com/limike954/trajectory-data-00016/issues/192)) ([83e23b0](https://github.com/limike954/trajectory-data-00016/commit/83e23b05c257e5558e06383ea4cd51c409ce4fec))
+* **retrieval:** Plan A foundation — temporal schema + signals + extraction ([#195](https://github.com/limike954/trajectory-data-00016/issues/195)) ([0e70cd3](https://github.com/limike954/trajectory-data-00016/commit/0e70cd3d7f36a0593669ff353206926b6b9121d0))
+
+
+### Bug Fixes
+
+* **ci:** poll crates.io sparse index, not v1 web API (was 5min false-fail) ([#184](https://github.com/limike954/trajectory-data-00016/issues/184)) ([542129b](https://github.com/limike954/trajectory-data-00016/commit/542129b0a18b7afcee210c6ecb93807e08f42929))
+* **ci:** rename Homebrew origin CLI tarball + add release archive smoke test ([#197](https://github.com/limike954/trajectory-data-00016/issues/197)) ([63fcd4c](https://github.com/limike954/trajectory-data-00016/commit/63fcd4c76ecc51859090af65bb35049713aa5047))
+* **eval:** assert page-faithfulness negative-controls are flagged ([#239](https://github.com/limike954/trajectory-data-00016/issues/239)) ([2b3601a](https://github.com/limike954/trajectory-data-00016/commit/2b3601a5f6791a664466accaf3365fa515d2563d))
+* **ingest:** opt-in deterministic write-time temporal grounding (ORIGIN_ENABLE_TEMPORAL_GROUNDING) ([#225](https://github.com/limike954/trajectory-data-00016/issues/225)) ([0ea8107](https://github.com/limike954/trajectory-data-00016/commit/0ea8107f00aacc4993e84a84d501892978d907e5))
+* **kg:** deterministic entity-resolution cascade - MinHash/LSH near-dedup (ORIGIN_ENABLE_ENTITY_MINHASH) ([#226](https://github.com/limike954/trajectory-data-00016/issues/226)) ([aa35a58](https://github.com/limike954/trajectory-data-00016/commit/aa35a58b19a50b07347ca51709cf028b3ec9744e))
+* **memory:** two-pool dedup+contradiction resolution in one LLM call (ORIGIN_ENABLE_DUAL_POOL_RESOLVE) ([#228](https://github.com/limike954/trajectory-data-00016/issues/228)) ([b93f09b](https://github.com/limike954/trajectory-data-00016/commit/b93f09b90014c33634d29c5c35ac59685f8cb86f))
+* **pages:** opt-in shrink-guard for LLM page rewrites (ORIGIN_MERGE_SHRINK_GUARD) ([#227](https://github.com/limike954/trajectory-data-00016/issues/227)) ([734ac52](https://github.com/limike954/trajectory-data-00016/commit/734ac52421d38d3c9dad1700b3e63114239220db))
+* **plugin:** MCP runner prefers ~/.origin/bin/origin-mcp over npx ([#199](https://github.com/limike954/trajectory-data-00016/issues/199)) ([3f1be92](https://github.com/limike954/trajectory-data-00016/commit/3f1be9264f9c2c4edbd8cf56c633c0bc2d9b5f48))
+* **provenance:** navigable source provenance in Obsidian projection (P1) ([#246](https://github.com/limike954/trajectory-data-00016/issues/246)) ([f93003c](https://github.com/limike954/trajectory-data-00016/commit/f93003c7b572af81114b7f82948f2aa116e9771d))
+* **refinery:** opt-in archive-not-delete soft eviction (ORIGIN_ENABLE_EVICTION) ([#233](https://github.com/limike954/trajectory-data-00016/issues/233)) ([c1759de](https://github.com/limike954/trajectory-data-00016/commit/c1759dee078b5ebf0e590d08da92165cc5b3eea0))
+* **rerank:** cross-encoder reranker via fastembed (P0 [#1](https://github.com/limike954/trajectory-data-00016/issues/1) retrieval lift) ([#187](https://github.com/limike954/trajectory-data-00016/issues/187)) ([c5a88b3](https://github.com/limike954/trajectory-data-00016/commit/c5a88b314ec32a14c77be642947cdb221b046004))
+* **retrieval:** CoT iterative retrieve-reason-retrieve loop (opt-in ORIGIN_ENABLE_COT_RETRIEVAL) ([#235](https://github.com/limike954/trajectory-data-00016/issues/235)) ([a3bf3c6](https://github.com/limike954/trajectory-data-00016/commit/a3bf3c6785621919690ed1a5974377fedcdb6b76))
+* **retrieval:** dual-granularity episode-channel (ORIGIN_ENABLE_EPISODE_CHANNEL) ([#224](https://github.com/limike954/trajectory-data-00016/issues/224)) ([395d1ae](https://github.com/limike954/trajectory-data-00016/commit/395d1ae58d78222d76efedc322350eb56301e3a6))
+* **retrieval:** eval-neutral retrieval cleanup ([#30](https://github.com/limike954/trajectory-data-00016/issues/30) [#42](https://github.com/limike954/trajectory-data-00016/issues/42) [#48](https://github.com/limike954/trajectory-data-00016/issues/48)) ([#208](https://github.com/limike954/trajectory-data-00016/issues/208)) ([131421d](https://github.com/limike954/trajectory-data-00016/commit/131421df2024308e8395357d15e73557a30535c2))
+* **retrieval:** LLM read-time strategy router (opt-in ORIGIN_LLM_ROUTE) ([#236](https://github.com/limike954/trajectory-data-00016/issues/236)) ([39c6e4d](https://github.com/limike954/trajectory-data-00016/commit/39c6e4d3f235e11728fe232b0bd29ad6b77c66b8))
+* **retrieval:** multi-vector per-fact child indexing (ORIGIN_ENABLE_FACT_CHANNEL) ([#229](https://github.com/limike954/trajectory-data-00016/issues/229)) ([0b66d0c](https://github.com/limike954/trajectory-data-00016/commit/0b66d0c113f5939282864887e75c17ec9b2a7cd3))
+* **retrieval:** opt-in FTS recall hardening (ORIGIN_ENABLE_FTS_HARDENING) ([#216](https://github.com/limike954/trajectory-data-00016/issues/216)) ([b76ea19](https://github.com/limike954/trajectory-data-00016/commit/b76ea19624c937802391813c56527d8925dda274))
+* **retrieval:** opt-in graph-activation gate (ORIGIN_ENABLE_GRAPH_GATE) ([#213](https://github.com/limike954/trajectory-data-00016/issues/213)) ([fc8679a](https://github.com/limike954/trajectory-data-00016/commit/fc8679a07fe554a2781e4fdd4b20a410ca1a2b91))
+* **retrieval:** opt-in hierarchical global-context prelude (ORIGIN_ENABLE_GLOBAL_PRELUDE) ([#232](https://github.com/limike954/trajectory-data-00016/issues/232)) ([1209879](https://github.com/limike954/trajectory-data-00016/commit/120987974c66bbd0c98152ffa4e039d2b4e59aaa))
+* **retrieval:** opt-in k-hop entity graph traversal (ORIGIN_ENABLE_GRAPH_KHOP) ([#231](https://github.com/limike954/trajectory-data-00016/issues/231)) ([da5a966](https://github.com/limike954/trajectory-data-00016/commit/da5a966ccb900e55fd31779903f3b8746e6bdc27))
+* **retrieval:** opt-in magnitude-preserving FTS score fusion (ORIGIN_MAGNITUDE_FUSION) ([#218](https://github.com/limike954/trajectory-data-00016/issues/218)) ([e60042d](https://github.com/limike954/trajectory-data-00016/commit/e60042dae953e2f9fade7058cbfffdfd1993cf7c))
+* **retrieval:** opt-in per-session result diversification cap (ORIGIN_ENABLE_SESSION_DIVERSITY) ([#222](https://github.com/limike954/trajectory-data-00016/issues/222)) ([3e5cf5a](https://github.com/limike954/trajectory-data-00016/commit/3e5cf5aaa733598d713d8e7f660ae81f9cd179f3))
+* **retrieval:** opt-in pseudo-relevance feedback retrieval (ORIGIN_PRF_ROUNDS) ([#230](https://github.com/limike954/trajectory-data-00016/issues/230)) ([b31a732](https://github.com/limike954/trajectory-data-00016/commit/b31a7325c861e21b37e5f9611e4ad16cecd8bff7))
+* **retrieval:** opt-in query-adaptive RRF channel reweighting (ORIGIN_ENABLE_QUERY_INTENT) ([#221](https://github.com/limike954/trajectory-data-00016/issues/221)) ([d6c883e](https://github.com/limike954/trajectory-data-00016/commit/d6c883ed9c4e52f9ab7fb3c913cfdc97c1ab64f3))
+* **retrieval:** opt-in wide-pool-seeded graph expansion (ORIGIN_ENABLE_GRAPH_SEED) ([#220](https://github.com/limike954/trajectory-data-00016/issues/220)) ([fbf42c4](https://github.com/limike954/trajectory-data-00016/commit/fbf42c445197b66c8e6963738e984c8c17cae1a4))
+* **retrieval:** page-channel as 4th RRF stream in search_memory_with_reranker ([#203](https://github.com/limike954/trajectory-data-00016/issues/203)) ([7d16b41](https://github.com/limike954/trajectory-data-00016/commit/7d16b410672a1175c4d2e8d02a65a9e7d77209d3))
+* **retrieval:** per-memory salience prior in ranking (ORIGIN_ENABLE_SALIENCE_PRIOR) ([#223](https://github.com/limike954/trajectory-data-00016/issues/223)) ([9cdabfe](https://github.com/limike954/trajectory-data-00016/commit/9cdabfeaf6d35969d02a40d6ce102eec1308b50f))
+* **retrieval:** query decomposition into independent subqueries (search_memory_decomposed) ([#214](https://github.com/limike954/trajectory-data-00016/issues/214)) ([25e573a](https://github.com/limike954/trajectory-data-00016/commit/25e573ae051f4084fa812b3318fca098446b0063))
+* **retrieval:** read-time context compression - opt-in ORIGIN_ENABLE_CONTEXT_COMPRESS ([#237](https://github.com/limike954/trajectory-data-00016/issues/237)) ([d2bc318](https://github.com/limike954/trajectory-data-00016/commit/d2bc318d346b950fe885b4048753548d7be6f58b))
+* **retrieval:** retrieval/ namespace + cherry-pick hard_filters from [#200](https://github.com/limike954/trajectory-data-00016/issues/200) + ORDER BY confidence ([#202](https://github.com/limike954/trajectory-data-00016/issues/202)) ([95d3644](https://github.com/limike954/trajectory-data-00016/commit/95d36448858e9d0e4b7ee40c0c51f1c7c46163dc))
+* **retrieval:** soft temporal proximity boost - opt-in ORIGIN_ENABLE_TEMPORAL_SOFT_BOOST ([#240](https://github.com/limike954/trajectory-data-00016/issues/240)) ([2b04a34](https://github.com/limike954/trajectory-data-00016/commit/2b04a346298783ccd51a126092c0268c0d38664f))
+* **retrieval:** wire query-side temporal filter (ORIGIN_ENABLE_TEMPORAL_FILTER) ([#219](https://github.com/limike954/trajectory-data-00016/issues/219)) ([068d166](https://github.com/limike954/trajectory-data-00016/commit/068d166233c129ae45ae469963934d2d29013553))
+* **seo:** crates.io metadata + drop stale darwin-x64 test assertion ([#177](https://github.com/limike954/trajectory-data-00016/issues/177)) ([7def4a0](https://github.com/limike954/trajectory-data-00016/commit/7def4a082f3804ef26c2ef97b310668983869786))
+* **server:** opt-in debounced background reflection (ORIGIN_ENABLE_REFLECTION_DEBOUNCE) ([#234](https://github.com/limike954/trajectory-data-00016/issues/234)) ([f1b4539](https://github.com/limike954/trajectory-data-00016/commit/f1b4539528b468c937b82e17191143632a4db773))
+
+
+### Performance Improvements
+
+* **ci:** native ARM Docker build (drop 90min QEMU emulation) ([#185](https://github.com/limike954/trajectory-data-00016/issues/185)) ([eefa266](https://github.com/limike954/trajectory-data-00016/commit/eefa2668781a045c62b518f059fdf113911a6533))
+
+## [0.7.0](https://github.com/limike954/trajectory-data-00016/compare/v0.6.1...v0.7.0) (2026-05-24)
+
+
+### Features
+
+* **cli:** implement Windows install via schtasks ([#162](https://github.com/limike954/trajectory-data-00016/issues/162)) ([ed9b96f](https://github.com/limike954/trajectory-data-00016/commit/ed9b96f6a76eaec4a7b2a32dbc6b7debfa9dd48b))
+* **cli:** origin space subcommands + doctor resolver state (Plan C) ([#159](https://github.com/limike954/trajectory-data-00016/issues/159)) ([fd28fb2](https://github.com/limike954/trajectory-data-00016/commit/fd28fb2915364a631531bc8d3bb00fbd06881055))
+* cross-platform Linux and Windows support ([#150](https://github.com/limike954/trajectory-data-00016/issues/150)) ([e732909](https://github.com/limike954/trajectory-data-00016/commit/e7329092884d063172d02a8898cf2b11ae81da29))
+* **eval:** KG-faithfulness benchmark (Plan C-B) ([#149](https://github.com/limike954/trajectory-data-00016/issues/149)) ([93b9982](https://github.com/limike954/trajectory-data-00016/commit/93b998288db6ca76adb371d4adf99886a55374ce))
+* **eval:** LLM judge for KG-faithfulness (Plan C-C) ([#152](https://github.com/limike954/trajectory-data-00016/issues/152)) ([f09fcf2](https://github.com/limike954/trajectory-data-00016/commit/f09fcf2878dea156e30d414082267efb6a5bab1e))
+* **eval:** page-distillation faithfulness benchmark (Plan C-D) ([#151](https://github.com/limike954/trajectory-data-00016/issues/151)) ([eda861c](https://github.com/limike954/trajectory-data-00016/commit/eda861c11d3611d8e4872e3287d7e775bd64bbc2))
+* **eval:** reproducibility foundations (Plan A) ([#145](https://github.com/limike954/trajectory-data-00016/issues/145)) ([a8424ef](https://github.com/limike954/trajectory-data-00016/commit/a8424ef9453dca62c3b4c0ed8bcd801a9e35cefe))
+* **eval:** structured binary judge via tool_use ([#164](https://github.com/limike954/trajectory-data-00016/issues/164)) ([23dba48](https://github.com/limike954/trajectory-data-00016/commit/23dba48dec7bcaedd50f3ba65d00367b4c07d319))
+* **plugin:** space resolver + 6-layer chain (Plan A) ([#153](https://github.com/limike954/trajectory-data-00016/issues/153)) ([0916e8c](https://github.com/limike954/trajectory-data-00016/commit/0916e8c5c83edd2c96b6d2e02d8124de2db12e95))
+* **server, mcp:** X-Origin-Space header + tool schema gating (Plan B) ([#156](https://github.com/limike954/trajectory-data-00016/issues/156)) ([285d11a](https://github.com/limike954/trajectory-data-00016/commit/285d11a78406585e08169c92bc669ac6ee7bac4c))
+
+
+### Bug Fixes
+
+* **ci:** release.yml — publish-crates correctness + add origin CLI to Homebrew tap ([#163](https://github.com/limike954/trajectory-data-00016/issues/163)) ([6780986](https://github.com/limike954/trajectory-data-00016/commit/67809868c982cccd39ab20b4ed38bc51569e3ab4))
+* **core:** serialize EVAL_MAX_USD env touches in eval_harness tests ([#160](https://github.com/limike954/trajectory-data-00016/issues/160)) ([ae9253c](https://github.com/limike954/trajectory-data-00016/commit/ae9253c87e72084cc2879362ccfc08ac7a60d93b))
+* **docker:** switch daemon image base to Debian trixie ([#158](https://github.com/limike954/trajectory-data-00016/issues/158)) ([97642c2](https://github.com/limike954/trajectory-data-00016/commit/97642c20857f159d6c34a748de18cafda063cecd))
+* **eval:** restore app/eval/fixtures to monorepo for L6 CI canary ([#148](https://github.com/limike954/trajectory-data-00016/issues/148)) ([379e2bc](https://github.com/limike954/trajectory-data-00016/commit/379e2bc9b961ef4f1a74dae32b2bb8f5831469e4))
+* harden MCP setup distribution path ([d6fb5da](https://github.com/limike954/trajectory-data-00016/commit/d6fb5daada78a677d2d61dfe2906f19be3597fad))
+* tighten version sync validation ([#139](https://github.com/limike954/trajectory-data-00016/issues/139)) ([80db565](https://github.com/limike954/trajectory-data-00016/commit/80db5652190a07b6fb79579c6fb01d62a116461b))
+
+## [0.6.1](https://github.com/limike954/trajectory-data-00016/compare/v0.6.0...v0.6.1) (2026-05-16)
+
+
+### Bug Fixes
+
+* sync README to npm packages + republish v0.6.0+ with README content ([#137](https://github.com/limike954/trajectory-data-00016/issues/137)) ([43e4ce9](https://github.com/limike954/trajectory-data-00016/commit/43e4ce966be985ce5b6888a9ff23360e1cc685d9))
+
+## [0.6.0](https://github.com/limike954/trajectory-data-00016/compare/v0.5.3...v0.6.0) (2026-05-16)
+
+
+### Features
+
+* BM-mode consumer-side accept dispatch ([#96](https://github.com/limike954/trajectory-data-00016/issues/96)) ([033ce55](https://github.com/limike954/trajectory-data-00016/commit/033ce5570f2e56f384c669e053dcfbcf661db822))
+* BM-mode curation mutate MCPs (Spec C-2) ([#105](https://github.com/limike954/trajectory-data-00016/issues/105)) ([73aec7a](https://github.com/limike954/trajectory-data-00016/commit/73aec7a127f31d31a41b518a6ebd6a37c304ccfa))
+* rename domain → space + complete e2e scoping (BREAKING CHANGE) ([#123](https://github.com/limike954/trajectory-data-00016/issues/123)) ([7281202](https://github.com/limike954/trajectory-data-00016/commit/72812025b0dbf73652bd8654f7016633fc2c76ad))
+
+
+### Bug Fixes
+
+* auto-supersede conflicting relations (last-write-wins) ([#111](https://github.com/limike954/trajectory-data-00016/issues/111)) ([eda6718](https://github.com/limike954/trajectory-data-00016/commit/eda67180ee8c390e6d5c4ed666c0e1dc24295936))
+* bundle quick wins for CI noise + correctness ([#102](https://github.com/limike954/trajectory-data-00016/issues/102)) ([edde4c9](https://github.com/limike954/trajectory-data-00016/commit/edde4c9e45ebde81c6a607a7a795e54d1e684752))
+* capture inline contradiction signal + surface bug fix ([#110](https://github.com/limike954/trajectory-data-00016/issues/110)) ([b35e843](https://github.com/limike954/trajectory-data-00016/commit/b35e843d0b15595d0ba17e867906e8e2762011dd))
+* **ci:** main-canary filter eval::token_efficiency → eval::retrieval ([#124](https://github.com/limike954/trajectory-data-00016/issues/124)) ([ecfd386](https://github.com/limike954/trajectory-data-00016/commit/ecfd3867164f7cfebe0e384900532f1bd020249b))
+* **ci:** split fmt/lint/test on ubuntu, pin toolchain + SHAs ([#117](https://github.com/limike954/trajectory-data-00016/issues/117)) ([f5cd75d](https://github.com/limike954/trajectory-data-00016/commit/f5cd75d51994725aa9d312711d13439724a45dbe))
+* **core:** apply supersedes_exclusion to MemoryDB::search ([#130](https://github.com/limike954/trajectory-data-00016/issues/130)) ([0add226](https://github.com/limike954/trajectory-data-00016/commit/0add2268201f794bdf0e3f510f6d0d6a27b8b750))
+* **core:** cross-process file lock around FastEmbed init ([#125](https://github.com/limike954/trajectory-data-00016/issues/125)) ([d7aaaab](https://github.com/limike954/trajectory-data-00016/commit/d7aaaab418ea1f0e5dcee084be3a1e89b5873e24))
+* **core:** honor ORIGIN_DATA_DIR in spaces.legacy_db_path ([#135](https://github.com/limike954/trajectory-data-00016/issues/135)) ([a5c23ee](https://github.com/limike954/trajectory-data-00016/commit/a5c23eebb0b7e6cc1995b7fac7586faea1f41b5a))
+* **distill:** respect user_edited + thread knowledge_path + add /distill rebuild ([#106](https://github.com/limike954/trajectory-data-00016/issues/106)) ([26a7345](https://github.com/limike954/trajectory-data-00016/commit/26a734549e3aed141543b1749deb4f025c89fe52))
+* gate MCP curation wrappers to stdio transport ([#122](https://github.com/limike954/trajectory-data-00016/issues/122)) ([d874907](https://github.com/limike954/trajectory-data-00016/commit/d87490775e2d213148d42d1f8dabbcef2731dbe0))
+* handoff pending-captures preview + list_pending plumbing (Spec C-3b) ([#114](https://github.com/limike954/trajectory-data-00016/issues/114)) ([4fe5fba](https://github.com/limike954/trajectory-data-00016/commit/4fe5fbae8a25f49a9f5f288a075cc43dfc41581a))
+* handoff status file uses Active/Backlog two-tier split + date stamps ([#116](https://github.com/limike954/trajectory-data-00016/issues/116)) ([636e49a](https://github.com/limike954/trajectory-data-00016/commit/636e49aa4e62b4df10e0fe22f58940261b79cfa8))
+* **kg:** coerce non-vocabulary relation types to related_to + prompt update ([#100](https://github.com/limike954/trajectory-data-00016/issues/100)) ([d6cd5d8](https://github.com/limike954/trajectory-data-00016/commit/d6cd5d8e9ce64617aa23e466cbea7640773d6979))
+* make origin CLI own runtime setup ([#128](https://github.com/limike954/trajectory-data-00016/issues/128)) ([4f6d946](https://github.com/limike954/trajectory-data-00016/commit/4f6d946153691821c6c7ae13b3529f7f9e47d174))
+* **mcp:** list_spaces tool + activate doc-path space filter ([#126](https://github.com/limike954/trajectory-data-00016/issues/126)) ([0ed205f](https://github.com/limike954/trajectory-data-00016/commit/0ed205fa21ff351ff38d7be6e1bb7a3d48c069ff))
+* **mcp:** observation CRUD wrappers (PR-A of bm-mode extraction) ([#95](https://github.com/limike954/trajectory-data-00016/issues/95)) ([fda9b63](https://github.com/limike954/trajectory-data-00016/commit/fda9b631fc05a990b4d38b469a944654ce6d9fad))
+* **refinery:** thread knowledge_path through re_distill_stale_pages ([#108](https://github.com/limike954/trajectory-data-00016/issues/108)) ([21a25a0](https://github.com/limike954/trajectory-data-00016/commit/21a25a09002373f120184798595227d11065b3be))
+* remove /refinery skill (power-user MCPs stay) ([#109](https://github.com/limike954/trajectory-data-00016/issues/109)) ([083f458](https://github.com/limike954/trajectory-data-00016/commit/083f4580fe9576a35c49f4938463b17c6536f538))
+* remove entity-suggestion mutate MCPs (dead scaffolding) ([#113](https://github.com/limike954/trajectory-data-00016/issues/113)) ([fe6fe18](https://github.com/limike954/trajectory-data-00016/commit/fe6fe182a77c12608f7375e7d4832ecfe375e972))
+* **server:** clone Arc&lt;MemoryDB&gt; before await in 3 space-mutate handlers ([#129](https://github.com/limike954/trajectory-data-00016/issues/129)) ([226ae8d](https://github.com/limike954/trajectory-data-00016/commit/226ae8d8ed0669064320af43745d69b56c56b8ee))
+* **server:** clone Arc&lt;MemoryDB&gt; before await in handle_list_memories ([#136](https://github.com/limike954/trajectory-data-00016/issues/136)) ([39a600d](https://github.com/limike954/trajectory-data-00016/commit/39a600d4bee3babb1a6b978d806e4b0d13ba93be))
+* **server:** clone Arc&lt;MemoryDB&gt; before await in remaining handlers ([#131](https://github.com/limike954/trajectory-data-00016/issues/131)) ([7236eeb](https://github.com/limike954/trajectory-data-00016/commit/7236eeb4f5a2a728ddbfd4d0abff6e77c1d43e35))
+* **skills:** /brief reads status file first + /review drops stale C-3b note ([#121](https://github.com/limike954/trajectory-data-00016/issues/121)) ([aa9899e](https://github.com/limike954/trajectory-data-00016/commit/aa9899e4bd3bd7a12df208ef14a61d02e0281cf0))
+* soft-archive supersede_relation via activity payload ([#120](https://github.com/limike954/trajectory-data-00016/issues/120)) ([daf9bc2](https://github.com/limike954/trajectory-data-00016/commit/daf9bc20a3e5bd081ea0560ec6a569bb04519b94))
+* stop emitting dedup_merge + detect_contradiction proposals ([#112](https://github.com/limike954/trajectory-data-00016/issues/112)) ([521498d](https://github.com/limike954/trajectory-data-00016/commit/521498d97c5df4984b1704abf97b592de0868e13))
+* surface pending revisions in /brief + scoped /review walks (Spec C-3 Phase 1) ([#107](https://github.com/limike954/trajectory-data-00016/issues/107)) ([54b4e3b](https://github.com/limike954/trajectory-data-00016/commit/54b4e3b522416494a5c647e8991810a4b1f93a91))
+* trust-tier auto-supersede for high-confidence contradictions ([#115](https://github.com/limike954/trajectory-data-00016/issues/115)) ([0c74271](https://github.com/limike954/trajectory-data-00016/commit/0c74271e0ba1ec42b1c1b1878db252a86cdfdb4a))
+
+## [0.5.3](https://github.com/limike954/trajectory-data-00016/compare/v0.5.2...v0.5.3) (2026-05-13)
+
+
+### Bug Fixes
+
+* get_page_sources MCP tool + auto-commit retry (close skill ↔ MCP boundary) ([#85](https://github.com/limike954/trajectory-data-00016/issues/85)) ([101b595](https://github.com/limike954/trajectory-data-00016/commit/101b59535e8a14836801f8a9b5054af387510377))
+* memory + page revision surfacing (Phase 1 of Task [#57](https://github.com/limike954/trajectory-data-00016/issues/57)) ([#91](https://github.com/limike954/trajectory-data-00016/issues/91)) ([02ddd43](https://github.com/limike954/trajectory-data-00016/commit/02ddd43d97f7b4a8d83af5ed24c4f15a437455df))
+* **memory_routes:** drop silent topic-match upsert from write path ([#84](https://github.com/limike954/trajectory-data-00016/issues/84)) ([46175a0](https://github.com/limike954/trajectory-data-00016/commit/46175a0dfc433272994def751828daf8f77e72f7))
+* **topic_match:** entity match must also satisfy similarity threshold ([#83](https://github.com/limike954/trajectory-data-00016/issues/83)) ([0670772](https://github.com/limike954/trajectory-data-00016/commit/067077225ac619d8e0c69deb54a9a0d3d4ec2a01))
+
+## [0.5.2](https://github.com/limike954/trajectory-data-00016/compare/v0.5.1...v0.5.2) (2026-05-12)
+
+
+### Bug Fixes
+
+* handoff skill — categorized confirm output + git retry for index.lock ([01f87da](https://github.com/limike954/trajectory-data-00016/commit/01f87da9a37cf289c4cc1659c39504dc68f620f4))
+* handoff skill — user-friendly labels mapped to daemon memory types ([9c14c2e](https://github.com/limike954/trajectory-data-00016/commit/9c14c2e957720293789246acfed4a4e594221ca2))
+* handoff skill uses daemon's 6 canonical memory types ([9c74d34](https://github.com/limike954/trajectory-data-00016/commit/9c74d34baa291b68c2e2fe63d3b9de3acbeb7ee3))
+* MCP wrappers for /api/pages/search + /api/pages/recent ([#77](https://github.com/limike954/trajectory-data-00016/issues/77)) ([6fab560](https://github.com/limike954/trajectory-data-00016/commit/6fab56012421a6f3b26b8acf601d009dfb53cdf6))
+* **pages:** llm-wiki foundations — user_edited, cluster cap, refresh route, wikilink graph, fs watcher ([#78](https://github.com/limike954/trajectory-data-00016/issues/78)) ([a611ae1](https://github.com/limike954/trajectory-data-00016/commit/a611ae1c21dad56caacdbd93f5ed7b87fae52b72))
+* plugin UX — ~/.origin consolidation, version pins, skill upgrades ([#73](https://github.com/limike954/trajectory-data-00016/issues/73)) ([4483dd6](https://github.com/limike954/trajectory-data-00016/commit/4483dd607ef1c8e3c9cdfd22a72e5ecc92ae606a))
+* PR [#73](https://github.com/limike954/trajectory-data-00016/issues/73) follow-ups — daemon version hook + Basic Memory skill phases ([#75](https://github.com/limike954/trajectory-data-00016/issues/75)) ([b27c0ef](https://github.com/limike954/trajectory-data-00016/commit/b27c0efee67d40c5b70403aa90bad92671c799b8))
+* reconcile README with PR [#72](https://github.com/limike954/trajectory-data-00016/issues/72) structure ([587b26c](https://github.com/limike954/trajectory-data-00016/commit/587b26cf2c532fd67898fec7b829148876634714))
+* remove duplicate Repo Map section from README ([f5b946e](https://github.com/limike954/trajectory-data-00016/commit/f5b946e41f33d225dede004213ef5f78cd96791e))
+* update release-please git-add paths for plugin/ subdir migration ([c711034](https://github.com/limike954/trajectory-data-00016/commit/c7110347ad46d6236703035c24575f5258c91799))
+
+## [0.5.1](https://github.com/limike954/trajectory-data-00016/compare/v0.5.0...v0.5.1) (2026-05-10)
+
+
+### Bug Fixes
+
+* align README with monorepo runtime ([#72](https://github.com/limike954/trajectory-data-00016/issues/72)) ([ce44ceb](https://github.com/limike954/trajectory-data-00016/commit/ce44ceb1e6ac62027b0f5b4366b6d69fdab053da))
+* **release:** drop origin-mcp from pre-flight dry-run ([a1b804b](https://github.com/limike954/trajectory-data-00016/commit/a1b804b4f4e9c1340cae06c3c26a049b85c35e6b))
+* **release:** make origin-types publish idempotent ([afde654](https://github.com/limike954/trajectory-data-00016/commit/afde6548d0875ea88b620128831f5259a324159c))
+* **release:** use RELEASE_TAG in npm + homebrew jobs ([f087f87](https://github.com/limike954/trajectory-data-00016/commit/f087f8772b585b187bed1cd9470b00471613ecf1))
+
+## [0.5.0](https://github.com/limike954/trajectory-data-00016/compare/v0.3.1...v0.5.0) (2026-05-10)
+
+
+### Features
+
+* **mcp:** switch to workspace inheritance, Apache-2.0, path dep on origin-types ([52721f9](https://github.com/limike954/trajectory-data-00016/commit/52721f9490b921cb74a9088322fa61c0a6203dd5))
+* merge origin-mcp + origin-plugin into monorepo (v0.5.0) ([bc95c84](https://github.com/limike954/trajectory-data-00016/commit/bc95c846d0a9b8f8381993a996ec26638e79895c))
+* merge origin-mcp into monorepo as crates/origin-mcp/ ([c982ec7](https://github.com/limike954/trajectory-data-00016/commit/c982ec738930671f9c7e3eb1f24227fa86fab756))
+* merge origin-plugin into monorepo (staging) ([0fdfe0e](https://github.com/limike954/trajectory-data-00016/commit/0fdfe0eeb7b683942bec75be6166dffef30b8c34))
+* **plugin:** update manifest for monorepo (v0.5.0, repository=origin) ([647bab1](https://github.com/limike954/trajectory-data-00016/commit/647bab165e21c56437bc613cbf28839282943e89))
+* **scripts:** add validate-versions.sh pre-flight check ([94587d2](https://github.com/limike954/trajectory-data-00016/commit/94587d2fc01befafcfe22c5e9dac79227b0abf2c))
+* **scripts:** extend bump-version.sh to sync npm + plugin manifests ([cb26bc4](https://github.com/limike954/trajectory-data-00016/commit/cb26bc484c51d8a3aabb95647997c08b238f9803))
+
+
+### Bug Fixes
+
+* bump npm/package.json + Cargo to 0.4.1 (sync after v0.4.0 npm publish skip) ([a8f6a59](https://github.com/limike954/trajectory-data-00016/commit/a8f6a5920469d25498c2ca4ee39f63a4363e05b3))
+* **ci,npm:** align npm syntax-check paths and metadata ([4c4e240](https://github.com/limike954/trajectory-data-00016/commit/4c4e2408515ff158c99572ff6b6ed7295052e9a4))
+* **ci:** quote rust job if-expression to fix YAML parse ([553eed7](https://github.com/limike954/trajectory-data-00016/commit/553eed770a78d5733f57155bab8434e12f100308))
+* **mcp:** suppress deprecated field warnings for include_goals + goals ([4dad838](https://github.com/limike954/trajectory-data-00016/commit/4dad83865732b069d853ca698a18504dd93933ef))
+* replace placeholder skills with locked verb set (init/brief/capture/recall/distill/review/forget/handoff) ([196dc75](https://github.com/limike954/trajectory-data-00016/commit/196dc7594b19f9d1e3205df698ccbd3bd9d8929a))
+
+## [0.3.1](https://github.com/limike954/trajectory-data-00016/compare/v0.3.0...v0.3.1) (2026-05-07)
+
+
+### Bug Fixes
+
+* /api/llm/test endpoint + app proxy (Phase 5 PR3 — recreated) ([#60](https://github.com/limike954/trajectory-data-00016/issues/60)) ([64805ee](https://github.com/limike954/trajectory-data-00016/commit/64805eedb1025177e0e43f095d67c854a0039b83))
+* origin-cli crate with subcommands (Phase 3 PR2) ([#54](https://github.com/limike954/trajectory-data-00016/issues/54)) ([3c9a60f](https://github.com/limike954/trajectory-data-00016/commit/3c9a60f9efba6ab5f8b0355f6625a290948ecf09))
+* Phase 5-D PR1 foundation — wire types + config fields + system_info inline ([#61](https://github.com/limike954/trajectory-data-00016/issues/61)) ([734920f](https://github.com/limike954/trajectory-data-00016/commit/734920f4a72a9548ca0db778d59abca770c2ad32))
+* Phase 5-D PR2 — drop origin-core dep from app crate ([#62](https://github.com/limike954/trajectory-data-00016/issues/62)) ([7ffda88](https://github.com/limike954/trajectory-data-00016/commit/7ffda88fdb3ac03717590632f3961614c801ef5d))
+
+## [0.3.0](https://github.com/limike954/trajectory-data-00016/compare/v0.2.1...v0.3.0) (2026-05-05)
+
+
+### Features
+
+* rename Concept → Page + expand MemoryType taxonomy ([4b91089](https://github.com/limike954/trajectory-data-00016/commit/4b91089f305d7e3f43ef49a4a0b8ddd44c4e8ab1))
+
+
+### Bug Fixes
+
+* add branded Origin setup flow ([dd4208a](https://github.com/limike954/trajectory-data-00016/commit/dd4208a85996d6487045463161aa9466e1c39e45))
+* **updater:** avoid temp LaunchAgent paths ([#48](https://github.com/limike954/trajectory-data-00016/issues/48)) ([14af3e4](https://github.com/limike954/trajectory-data-00016/commit/14af3e4321948952376da767830c2bf4afca3041))
+
+## [0.2.1](https://github.com/limike954/trajectory-data-00016/compare/v0.2.0...v0.2.1) (2026-05-03)
+
+
+### Bug Fixes
+
+* **updater:** emit release updater metadata ([#43](https://github.com/limike954/trajectory-data-00016/issues/43)) ([ceedde4](https://github.com/limike954/trajectory-data-00016/commit/ceedde4a82979838b0f56e586e77722e0c0b16f0))
+
+## [0.2.0](https://github.com/limike954/trajectory-data-00016/compare/v0.1.4...v0.2.0) (2026-05-03)
+
+
+### Features
+
+* Tauri auto-updater + pnpm update-all + UX polish ([#30](https://github.com/limike954/trajectory-data-00016/issues/30)) ([d898d6b](https://github.com/limike954/trajectory-data-00016/commit/d898d6b901ee85c2adbb7d31dbc4624dd2f016a2))
+* tray + lifecycle decoupling (LSUIElement + launchd) ([#39](https://github.com/limike954/trajectory-data-00016/issues/39)) ([b185967](https://github.com/limike954/trajectory-data-00016/commit/b185967cf17e1b1f49824aa93bc358f528616c03))
+
+
+### Bug Fixes
+
+* **ci:** use RELEASE_TOKEN for version-sync push in release-please ([#24](https://github.com/limike954/trajectory-data-00016/issues/24)) ([585b7b0](https://github.com/limike954/trajectory-data-00016/commit/585b7b02549ce4b3aeaf9f30bb62d0e3d4f72dd0))
+* **db:** insert_concept dual-writes concept_sources at creation ([#37](https://github.com/limike954/trajectory-data-00016/issues/37)) ([239fe35](https://github.com/limike954/trajectory-data-00016/commit/239fe35bbc96782cbff3eb79d1cf28f529030111))
+* **db:** migration 44 backfills concept_sources from source_memory_ids JSON ([#36](https://github.com/limike954/trajectory-data-00016/issues/36)) ([7791811](https://github.com/limike954/trajectory-data-00016/commit/77918111791f124569e0d11b974e209dd001ed20))
+* eval module restructure + Batch API integration ([#27](https://github.com/limike954/trajectory-data-00016/issues/27)) ([2ca12c1](https://github.com/limike954/trajectory-data-00016/commit/2ca12c1d10a2880bcf8056a7afd3d9b8fcefdc6e))
+* **eval:** default enrichment to on-device, drop dead token_efficiency.rs ([b23f0bd](https://github.com/limike954/trajectory-data-00016/commit/b23f0bda7fbebeffde5b4a49af92e0a30ba4cd17))
+* **eval:** EVAL_BASELINES_DIR env var for worktree-agnostic cache sharing ([#33](https://github.com/limike954/trajectory-data-00016/issues/33)) ([f855932](https://github.com/limike954/trajectory-data-00016/commit/f855932a761858372d7242fa4007833173efadbc))
+* **eval:** per-scenario DBs in full-pipeline eval (LoCoMo + LME) ([#32](https://github.com/limike954/trajectory-data-00016/issues/32)) ([2566c61](https://github.com/limike954/trajectory-data-00016/commit/2566c612e5eae5c3dbcd491c3ac9b44dd543b57f))
+* full-pipeline eval + source overlap concept gate + 3 production bugs ([#29](https://github.com/limike954/trajectory-data-00016/issues/29)) ([e8923b7](https://github.com/limike954/trajectory-data-00016/commit/e8923b720750de434e257378f829ddcc0d16bf79))
+* **hooks:** pre-push skips clippy + tests + coverage on docs-only changes ([#26](https://github.com/limike954/trajectory-data-00016/issues/26)) ([e3c0124](https://github.com/limike954/trajectory-data-00016/commit/e3c0124831ffd446121c942bb37dc40a275cc480))
+* **updater:** in-app toast overlay + Settings version footer ([#40](https://github.com/limike954/trajectory-data-00016/issues/40)) ([b51d244](https://github.com/limike954/trajectory-data-00016/commit/b51d24477b5668f615c849149c4a663d5e4ffb20))
+
+## [0.1.4](https://github.com/limike954/trajectory-data-00016/compare/v0.1.3...v0.1.4) (2026-04-26)
+
+
+### Bug Fixes
+
+* **ci:** skip CI on release-please merge commits ([7c74be7](https://github.com/limike954/trajectory-data-00016/commit/7c74be78ddbe56676a71eb0d4052f0234a8a1c84))
+* **distill:** prevent generic-title and runaway-cluster concepts ([#23](https://github.com/limike954/trajectory-data-00016/issues/23)) ([c3ff292](https://github.com/limike954/trajectory-data-00016/commit/c3ff292859d25a7d877afade9be322128cf2d04d))
+* enrichment status honesty -- per-step tracking + self-healing ([#9](https://github.com/limike954/trajectory-data-00016/issues/9)) ([1f18813](https://github.com/limike954/trajectory-data-00016/commit/1f1881392c08018e7c99579b1b7bbd8d4411894d))
+* **hooks:** run targeted clippy in pre-commit, not just cargo check ([a99681c](https://github.com/limike954/trajectory-data-00016/commit/a99681c753a4f68ba3cb5785d50d2923f1b2c694))
+* **quality-gate:** fail closed when embedding fails, not open ([8661a80](https://github.com/limike954/trajectory-data-00016/commit/8661a803cf0c4f269f1fe2366b961411ac088f42))
+* remove useless format\! in refinery.rs ([4ae9195](https://github.com/limike954/trajectory-data-00016/commit/4ae9195a1f0b24d31317617230813a944f55c6a0))
+* self-healing title re-enrichment for truncated titles ([#22](https://github.com/limike954/trajectory-data-00016/issues/22)) ([28b731c](https://github.com/limike954/trajectory-data-00016/commit/28b731cbbba0702cf9c55dc2caf562ea8deb6823))
+
+## [0.1.3](https://github.com/limike954/trajectory-data-00016/compare/v0.1.2...v0.1.3) (2026-04-25)
+
+
+### Bug Fixes
+
+* **ci:** add workflow_dispatch to release.yml for manual re-trigger ([85c2842](https://github.com/limike954/trajectory-data-00016/commit/85c28420587076da33786fdbf2061abe51b0251c))
+* **ci:** drop Origin prefix from release name, remove dead config ([aa25245](https://github.com/limike954/trajectory-data-00016/commit/aa25245dbe561df2d799f46664e277b4c4c3b953))
+* **ci:** single release per version, consistent titles, changelog in body ([d30930b](https://github.com/limike954/trajectory-data-00016/commit/d30930b1ff98024737ca837725a38a481bcea028))
+* **ci:** use env context for secrets check in workflow_dispatch ([cb84b95](https://github.com/limike954/trajectory-data-00016/commit/cb84b954a14af74b0f9184ebcf80bde3fb45c024))
+* **ci:** use PAT in release-please so tag push triggers release build ([928ce65](https://github.com/limike954/trajectory-data-00016/commit/928ce6508b57e8257e05d41ba5c413280b7872b1))
+* **eval:** token efficiency evaluation framework ([#3](https://github.com/limike954/trajectory-data-00016/issues/3)) ([311ceea](https://github.com/limike954/trajectory-data-00016/commit/311ceea4543f5c02864e03d9fe7d57fa3197ca61))
+
+## [0.1.2](https://github.com/limike954/trajectory-data-00016/compare/v0.1.1...v0.1.2) (2026-04-24)
+
+
+### Bug Fixes
+
+* **app:** actually add fixture-gen feature gate ([aff3ffb](https://github.com/limike954/trajectory-data-00016/commit/aff3ffb75639ce70f8a788937a9c9c3d3900264a))
+* **app:** gate fixture_gen dev binary behind opt-in feature ([ffa992e](https://github.com/limike954/trajectory-data-00016/commit/ffa992ee19b61115cf08628a01d6fe3bde9f16a8))
+* **app:** spawn origin-server sidecar by bare name ([6e7f15d](https://github.com/limike954/trajectory-data-00016/commit/6e7f15de5c852cf4593fc920ab303d44970b91cc))
+* **app:** tee logs to ~/Library/Logs so sidecar errors are visible ([045ebb8](https://github.com/limike954/trajectory-data-00016/commit/045ebb82963bff4d331f5df2f4e7ec177421486d))
+* auto-format on commit and auto-activate git hooks ([57f6170](https://github.com/limike954/trajectory-data-00016/commit/57f617034c753792abe8105ce1559bb78b3a8daf))
+* bump version to 0.1.2 ([33df942](https://github.com/limike954/trajectory-data-00016/commit/33df9420e72348b2c0a232257f9d449af3ca5950))
+* cache FastEmbed ONNX model in CI to prevent flaky test failures ([003299d](https://github.com/limike954/trajectory-data-00016/commit/003299d5e04a68aac7f64249d9b60f840478ea16))
+* cargo fmt on db.rs test formatting ([b6a6f32](https://github.com/limike954/trajectory-data-00016/commit/b6a6f32349aee720be5ede7f1719cf46c441a7bb))
+* filter superseded source memories in concept re-distill ([30c90e5](https://github.com/limike954/trajectory-data-00016/commit/30c90e58fbd3850f01ce9acf0580e1abeabf4624))
+* force next release-please version to 0.1.2 via release-as ([da8b62a](https://github.com/limike954/trajectory-data-00016/commit/da8b62a88a62c18d5da6668d67780cea573c8c74))
+* force v0.1.2 release-as, document feat: bumps minor pre-1.0 ([7ca2c63](https://github.com/limike954/trajectory-data-00016/commit/7ca2c636beaadadad356221b3c841978ad0b4588))
+* make feat: bump patch (not minor) while pre-1.0 ([52b147e](https://github.com/limike954/trajectory-data-00016/commit/52b147ec34d6b9cd7bf6d8cb284ffa2c5bc7e664))
+* **quality-gate:** require 20+ token chars for bearer credential match ([a606636](https://github.com/limike954/trajectory-data-00016/commit/a6066360c384430565340a4a1c76411b45a8fd76))
+* **quality-gate:** require non-alpha char in bearer token match ([0c3e9a6](https://github.com/limike954/trajectory-data-00016/commit/0c3e9a654b61bb0bb41adbb5ab7c8788eb126d0c))
+* remove empty APPLE_ID/PASSWORD/TEAM_ID from tauri-action env ([3bc4a9a](https://github.com/limike954/trajectory-data-00016/commit/3bc4a9a76fcd7126138db617ece98925ec859d0d))
+* skip crates.io publish when CARGO_REGISTRY_TOKEN not set ([1bb6ccc](https://github.com/limike954/trajectory-data-00016/commit/1bb6cccb7c4d170d590d49d92096dd39b757bacd))
+* vector search for concepts (hybrid vector + FTS + RRF) ([#8](https://github.com/limike954/trajectory-data-00016/issues/8)) ([74c8287](https://github.com/limike954/trajectory-data-00016/commit/74c828776ba3d547195436328d07b41e1e25abcf))
+* **workspace:** move fixture_gen to origin-core so Tauri doesn't bundle it ([8f076a7](https://github.com/limike954/trajectory-data-00016/commit/8f076a71846777869b5b10f45b7842d23f3fe397))
+
+## [0.2.0](https://github.com/limike954/trajectory-data-00016/compare/v0.1.0...v0.2.0) (2026-04-23)
+
+
+### Features
+
+* automated release pipeline with release-please ([c9395ac](https://github.com/limike954/trajectory-data-00016/commit/c9395ac91601de680766eb13c2c9a89603fb5f45))
+* code signing and notarization infrastructure ([f5614e8](https://github.com/limike954/trajectory-data-00016/commit/f5614e830f6338b8e2d76a41b5072030a72f24f9))
+* **kg:** alias resolution and relation vocabulary query methods ([e5e5913](https://github.com/limike954/trajectory-data-00016/commit/e5e59138fcee0310ad806784748f3f20fe3fa727))
+* **kg:** alias-based 4-step entity resolution ([69e08de](https://github.com/limike954/trajectory-data-00016/commit/69e08def7f55baeb51645cadbe89385b5a2a96ab))
+* **kg:** migration 40 - alias table, relation vocabulary, dedup ([cd327ae](https://github.com/limike954/trajectory-data-00016/commit/cd327aeda28760bd0dcac216b8a77d174f1f7715))
+* **kg:** migration 40 - alias table, relation vocabulary, dedup ([5ef6db4](https://github.com/limike954/trajectory-data-00016/commit/5ef6db4ac7e6a24b997d53e8e3bb869443dd5c38))
+* **kg:** periodic rethink pass + integration test ([b73a498](https://github.com/limike954/trajectory-data-00016/commit/b73a4985bc1e6131ee56cf5b41713eda8dd86d94))
+* **kg:** post-store verification checks for entities, concepts, relations ([d76a533](https://github.com/limike954/trajectory-data-00016/commit/d76a5337a136d369cfabe7eebd3479a5c859101a))
+* **kg:** relation type normalization at ingest, source_memory_id tracking ([34c76cd](https://github.com/limike954/trajectory-data-00016/commit/34c76cd7d61f31ce8b2d09c47dc3207554d7941e))
+* **kg:** self-healing entity backfill phase in refinery ([298a8d9](https://github.com/limike954/trajectory-data-00016/commit/298a8d968f07a21536106e3ae4a5a5a480e58a66))
+* **kg:** structured extraction prompt with vocabulary and confidence ([2342841](https://github.com/limike954/trajectory-data-00016/commit/23428412324275ecb8f64141ab4984ad8ed271b3))
+* knowledge graph quality - extraction, aliases, verification, rethink ([1beb6a3](https://github.com/limike954/trajectory-data-00016/commit/1beb6a3d5e3078be7d043a91768bdee7c01ef848))
+* knowledge graph quality + chat template fix ([#5](https://github.com/limike954/trajectory-data-00016/issues/5)) ([1beb6a3](https://github.com/limike954/trajectory-data-00016/commit/1beb6a3d5e3078be7d043a91768bdee7c01ef848))
+* topic-key upsert + concept source linking ([#4](https://github.com/limike954/trajectory-data-00016/issues/4)) ([84874c1](https://github.com/limike954/trajectory-data-00016/commit/84874c1b96644eec7366d934188c52771ac0b5f9))
+
+
+### Bug Fixes
+
+* apply Qwen chat template in OnDeviceProvider (entities never extracted via API) ([c8a3f84](https://github.com/limike954/trajectory-data-00016/commit/c8a3f84d354410ed39aa96022330746d29dbfd2f))
+* filter concepts by domain in list endpoint ([ae06a76](https://github.com/limike954/trajectory-data-00016/commit/ae06a7686eb50c2d5e4f640392055a6c63a4da11))
+* **kg:** critical review fixes - upsert, case-insensitive resolution, idempotent migration ([c42395d](https://github.com/limike954/trajectory-data-00016/commit/c42395dd6aa3e656f07b323e2ca841b0502d9523))
+* **kg:** rename migration 40 refs to 41 + prevent orphaned aliases ([3d8ecaf](https://github.com/limike954/trajectory-data-00016/commit/3d8ecaf817a5185dac0392f8227d562584393e10))
+* remove Cargo.toml from release-please extra-files ([cb054a0](https://github.com/limike954/trajectory-data-00016/commit/cb054a0fac7f92996dbb549b1a69c706ac3299bd))
+* switch release-please to simple type with version markers ([ba46e0b](https://github.com/limike954/trajectory-data-00016/commit/ba46e0b0f96f4401a03b1ed4201737913d252de9))
+* use node release-type for cargo workspace compatibility ([480c545](https://github.com/limike954/trajectory-data-00016/commit/480c545d9a21d34c52d66cba91dfa276d1756c25))

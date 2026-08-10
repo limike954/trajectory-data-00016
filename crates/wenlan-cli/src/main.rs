@@ -1,0 +1,220 @@
+// SPDX-License-Identifier: Apache-2.0
+use clap::{Parser, Subcommand};
+use output::OutputFormat;
+use std::path::PathBuf;
+use std::process::ExitCode;
+use wenlan_cli::{client, commands, output};
+use wenlan_types::lint::LintProfile;
+
+#[derive(Parser)]
+#[command(
+    name = "wenlan",
+    version,
+    about = "Wenlan CLI. Set up and use the local Wenlan runtime."
+)]
+struct Cli {
+    #[command(subcommand)]
+    command: Commands,
+
+    /// Output format. Auto-detects JSON when piped, table on TTY.
+    #[arg(long, value_enum, default_value_t = OutputFormat::Auto, global = true)]
+    format: OutputFormat,
+
+    /// Suppress all non-error output. Useful for scripts.
+    #[arg(long, short, global = true)]
+    quiet: bool,
+}
+
+#[derive(Subcommand)]
+enum Commands {
+    /// Show background process, model, API key, and memory state.
+    Status,
+    /// Guided setup for local memory, a local model, or an Anthropic key.
+    Setup {
+        /// Set up without a model or API key.
+        #[arg(long)]
+        basic: bool,
+        /// Download and select a local model, for example qwen3-4b.
+        #[arg(long, value_name = "MODEL_ID")]
+        model: Option<String>,
+        /// Read an Anthropic key from this environment variable.
+        #[arg(long = "anthropic-api-key-env", value_name = "ENV_VAR")]
+        anthropic_api_key_env: Option<String>,
+        /// Skip confirmation prompts where possible.
+        #[arg(short = 'y', long)]
+        yes: bool,
+    },
+    /// Control whether Wenlan keeps running in the background.
+    Background {
+        #[command(subcommand)]
+        command: commands::service::BackgroundCommand,
+    },
+    /// Restart the Wenlan background process. Required after an update.
+    Restart,
+    /// Diagnose runtime, model, and API key setup.
+    Doctor,
+    /// Check memory, Pages, runtime, and operation health through the daemon.
+    Lint {
+        #[arg(long)]
+        profile: Option<LintProfile>,
+        /// Limit checks to one registered space, or `uncategorized`.
+        #[arg(long)]
+        space: Option<String>,
+        /// Permit a deep semantic pass to use an already configured external provider.
+        #[arg(long)]
+        allow_external: bool,
+        /// Return bounded high-recall semantic candidates for the calling agent.
+        #[arg(long)]
+        agent_assist: bool,
+        /// Submit typed agent verdicts produced from a prior prepare report.
+        #[arg(long, value_name = "JSON_FILE")]
+        agent_submission: Option<PathBuf>,
+    },
+    /// Manage local models.
+    Models {
+        #[command(subcommand)]
+        command: commands::setup::ModelCommand,
+    },
+    /// Manage provider API keys.
+    Keys {
+        #[command(subcommand)]
+        command: commands::setup::KeyCommand,
+    },
+    /// Connect Wenlan to a supported agent or editor.
+    Connect(commands::mcp::ConnectArgs),
+    /// Search memories by query (vector + FTS hybrid).
+    Search {
+        /// Search query.
+        query: String,
+        /// Max results (default 10).
+        #[arg(short, long, default_value_t = 10)]
+        limit: usize,
+    },
+    /// Recall the working memory bundle for a query.
+    Recall {
+        /// Query to recall context for.
+        query: String,
+    },
+    /// Browse distilled pages, or open one in your editor by title query.
+    Pages {
+        /// Title/filename substring. Omit to list pages newest-first.
+        query: Option<String>,
+        /// Max pages to list (newest-first). 0 = all. Ignored when a query opens a page.
+        #[arg(short, long, default_value_t = 20)]
+        limit: usize,
+    },
+    /// Manage folders and files Wenlan should learn from.
+    Sources {
+        #[command(subcommand)]
+        command: commands::ingest::SourcesCommand,
+    },
+    /// Capture a memory. Provide text positionally, or use --file, or pipe via stdin.
+    Capture {
+        /// Content text. If omitted and --file unset, read from stdin.
+        text: Option<String>,
+        /// Read content from a file.
+        #[arg(short, long)]
+        file: Option<std::path::PathBuf>,
+        /// Memory type (e.g. fact, task, decision).
+        #[arg(short = 't', long = "type")]
+        memory_type: Option<String>,
+    },
+    /// List recent memories.
+    Memories {
+        /// Max results.
+        #[arg(short, long, default_value_t = 20)]
+        limit: usize,
+        /// Filter by memory type.
+        #[arg(short = 't', long = "type")]
+        memory_type: Option<String>,
+    },
+    /// Walk pending revisions (conflicts / merges) awaiting your accept or dismiss.
+    Curate {
+        #[command(subcommand)]
+        action: Option<commands::curate::CurateAction>,
+    },
+    /// Manage registered agents (list / show / edit).
+    Agents {
+        #[command(subcommand)]
+        cmd: commands::agents::AgentsCmd,
+    },
+    /// Manage memory spaces (list, add, default, move, show).
+    Spaces {
+        #[command(subcommand)]
+        cmd: commands::space::SpaceCmd,
+    },
+}
+
+#[tokio::main]
+async fn main() -> anyhow::Result<ExitCode> {
+    let cli = Cli::parse();
+    let client = client::WenlanClient::from_env();
+    // Resolve Auto once based on stdout TTY state. Subcommands receive Json or Table only.
+    let format = cli.format.resolve();
+    match cli.command {
+        Commands::Status => commands::status::run(&client, format, cli.quiet).await?,
+        Commands::Setup {
+            basic,
+            model,
+            anthropic_api_key_env,
+            yes,
+        } => {
+            commands::setup::run_setup(commands::setup::SetupArgs {
+                basic,
+                model,
+                anthropic_api_key_env,
+                yes,
+            })
+            .await?
+        }
+        Commands::Background { command } => commands::service::run_background(command)?,
+        Commands::Restart => commands::service::restart()?,
+        Commands::Doctor => commands::setup::run_doctor().await?,
+        Commands::Lint {
+            profile,
+            space,
+            allow_external,
+            agent_assist,
+            agent_submission,
+        } => {
+            return Ok(commands::lint::run(
+                &client,
+                format,
+                cli.quiet,
+                profile,
+                space,
+                allow_external,
+                agent_assist,
+                agent_submission,
+            )
+            .await)
+        }
+        Commands::Models { command } => commands::setup::run_model(command).await?,
+        Commands::Keys { command } => commands::setup::run_key(command).await?,
+        Commands::Connect(args) => commands::mcp::run_connect(args, cli.quiet)?,
+        Commands::Search { query, limit } => {
+            commands::search::run(&client, format, cli.quiet, query, limit).await?
+        }
+        Commands::Recall { query } => {
+            commands::recall::run(&client, format, cli.quiet, query).await?
+        }
+        Commands::Pages { query, limit } => commands::pages::run(format, cli.quiet, query, limit)?,
+        Commands::Sources { command } => {
+            commands::ingest::run_sources(&client, format, cli.quiet, command).await?
+        }
+        Commands::Capture {
+            text,
+            file,
+            memory_type,
+        } => commands::store::run(&client, format, cli.quiet, text, file, memory_type).await?,
+        Commands::Memories { limit, memory_type } => {
+            commands::list::run(&client, format, cli.quiet, limit, memory_type).await?
+        }
+        Commands::Curate { action } => {
+            commands::curate::run(&client, format, cli.quiet, action).await?
+        }
+        Commands::Agents { cmd } => commands::agents::run(&client, format, cli.quiet, cmd).await?,
+        Commands::Spaces { cmd } => commands::space::run(&client, format, cli.quiet, cmd).await?,
+    }
+    Ok(ExitCode::SUCCESS)
+}

@@ -1,0 +1,50 @@
+{
+  "name": "wenlan",
+  "version": "0.13.2",
+  "description": "Local-first memory + knowledge layer for AI agents.",
+  "keywords": [
+    "ai-memory",
+    "llm-wiki",
+    "long-term-memory",
+    "local-first",
+    "wiki",
+    "wenlan",
+    "memory",
+    "ai",
+    "llm",
+    "agents",
+    "knowledge",
+    "claude",
+    "chatgpt",
+    "installer",
+    "setup"
+  ],
+  "homepage": "https://github.com/limike954/trajectory-data-00016#readme",
+  "bugs": {
+    "url": "https://github.com/limike954/trajectory-data-00016/issues"
+  },
+  "author": "7xuanlu <h164654156465@gmail.com>",
+  "license": "Apache-2.0",
+  "bin": {
+    "wenlan": "run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/limike954/trajectory-data-00016",
+    "directory": "crates/wenlan-cli/npm"
+  },
+  "files": [
+    "run.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
